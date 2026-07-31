@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="400" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="DialogBank">
+		<node id="DialogBank">
+			<children>
+				<node id="Resource">
+					<attribute id="ID" type="FixedString" value="3e2d558f-bfe9-5232-540c-25f0d57db172" />
+					<attribute id="SourceFile" type="LSString" value="Mods/BG3AI_6394b535-2ff8-79b6-93c1-49f9b5468f62/Story/Dialogs/laezeltest.lsj" />
+					<attribute id="Name" type="LSString" value="laezeltest" />
+					<attribute id="automated" type="bool" value="True" />
+					<attribute id="isWorld" type="bool" value="False" />
+					<attribute id="isBehaviour" type="bool" value="False" />
+					<attribute id="EnableTimeline" type="bool" value="True" />
+					<attribute id="BlockFTB" type="bool" value="True" />
+					<attribute id="AllowDeadSpeakers" type="bool" value="False" />
+					<attribute id="IsAllowingJoinCombat" type="bool" value="False" />
+					<attribute id="isSubbedDialog" type="bool" value="False" />
+					<attribute id="isPrivateDialog" type="bool" value="False" />
+					<children>
+						<node id="SpeakerSlotsWithLines">
+							<attribute id="HasLines" type="bool" value="True" />
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

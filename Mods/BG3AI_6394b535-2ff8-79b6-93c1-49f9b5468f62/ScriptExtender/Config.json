@@ -1,0 +1,6 @@
+{
+  "RequiredVersion": 30,
+  "ModTable": "BG3AI",
+  "FeatureFlags": ["Lua"]
+}
+
