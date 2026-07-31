@@ -1,0 +1,739 @@
+{
+    "SchemaVersion": 1,
+    "Optional": true,
+    "Tabs": [
+        {
+            "TabName": "Keybindings",
+            "TabId": "keybindings",
+            "Sections": [
+                {
+                    "SectionId": "keyboard_actions_section",
+                    "SectionName": "Keyboard Actions",
+                    "Settings": [
+                        {
+                            "Id": "open_close_keybinding",
+                            "Name": "Open/Close Box",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F4",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to open or close the dialog input box."
+                        },
+                        {
+                            "Id": "open_close_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only open/close the box and lose its default game action."
+                        },
+                        {
+                            "Id": "focus_input_keybinding",
+                            "Name": "Focus Text Input",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F5",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to open the box and jump to the text input field."
+                        },
+                        {
+                            "Id": "focus_input_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only focus the text input and lose its default game action."
+                        },
+                        {
+                            "Id": "send_keybinding",
+                            "Name": "Send Message",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F6",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to send the current message (same as clicking Send)."
+                        },
+                        {
+                            "Id": "send_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only send messages and lose its default game action."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Controller",
+            "TabId": "controller",
+            "Sections": [
+                {
+                    "SectionId": "controller_actions_section",
+                    "SectionName": "Controller Actions",
+                    "Settings": [
+                        {
+                            "Id": "controller_open_close_button",
+                            "Name": "Open/Close Box",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Controller button to open or close the dialog input box. Leave blank to disable."
+                        },
+                        {
+                            "Id": "controller_open_close_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this button will only open/close the box and lose its default game action."
+                        },
+                        {
+                            "Id": "controller_focus_input_button",
+                            "Name": "Focus Text Input",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Controller button to open the box and focus the text input. Leave blank to disable."
+                        },
+                        {
+                            "Id": "controller_focus_input_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this button will only focus the text input and lose its default game action."
+                        },
+                        {
+                            "Id": "controller_send_button",
+                            "Name": "Send Message",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Controller button to send the current message. Leave blank to disable."
+                        },
+                        {
+                            "Id": "controller_send_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this button will only send messages and lose its default game action."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Disabled Keys",
+            "TabId": "disabled_keys",
+            "Sections": [
+                {
+                    "SectionId": "disabled_keyboard_section",
+                    "SectionName": "Disabled Keyboard Keys",
+                    "Description": "Assign keyboard keys here to suppress their default game action. These keys will do nothing — no mod action and no base game action.",
+                    "Settings": [
+                        {
+                            "Id": "disabled_key_1",
+                            "Name": "Disabled Key 1",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_1_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_2",
+                            "Name": "Disabled Key 2",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_2_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_3",
+                            "Name": "Disabled Key 3",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_3_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_4",
+                            "Name": "Disabled Key 4",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_4_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_5",
+                            "Name": "Disabled Key 5",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_5_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_6",
+                            "Name": "Disabled Key 6",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_6_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_7",
+                            "Name": "Disabled Key 7",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_7_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_8",
+                            "Name": "Disabled Key 8",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_8_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_9",
+                            "Name": "Disabled Key 9",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_9_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_10",
+                            "Name": "Disabled Key 10",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_10_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        }
+                    ]
+                },
+                {
+                    "SectionId": "disabled_controller_section",
+                    "SectionName": "Disabled Controller Buttons",
+                    "Description": "Assign controller buttons here to suppress their default game action. These buttons will do nothing — no mod action and no base game action.",
+                    "Settings": [
+                        {
+                            "Id": "disabled_ctrl_1",
+                            "Name": "Disabled Button 1",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_1_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_2",
+                            "Name": "Disabled Button 2",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_2_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_3",
+                            "Name": "Disabled Button 3",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_3_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_4",
+                            "Name": "Disabled Button 4",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_4_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_5",
+                            "Name": "Disabled Button 5",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_5_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_6",
+                            "Name": "Disabled Button 6",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_6_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_7",
+                            "Name": "Disabled Button 7",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_7_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_8",
+                            "Name": "Disabled Button 8",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_8_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_9",
+                            "Name": "Disabled Button 9",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_9_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_10",
+                            "Name": "Disabled Button 10",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_10_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
