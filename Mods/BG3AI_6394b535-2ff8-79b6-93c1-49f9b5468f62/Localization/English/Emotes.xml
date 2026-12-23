@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="hf227668cg8e21g4060ga5a8g10612bda5b33" version="1">Emotes: Dance</content>
+  <content contentuid="h230c0dd4gb760g417fgb492gd3b21881e855" version="1">Dance!</content>
+  <content contentuid="ha0c64c3fgebf1g4ef7g8a3bgf2f4a488f197" version="1">Do the Volo</content>
+  <content contentuid="h450f63e9g6545g4260g99b5g3ed43e927cf5" version="1">Ladies call me Volo.&lt;br&gt;Ye already know though.&lt;br&gt;Maidens down horrendous when I play my solo.</content>
+  <content contentuid="h1cfe99d9g1bf1g4f07gb031g0baf9abf4520" version="1">Everybody Do the Volo</content>
+  <content contentuid="h0c2c93f5g4229g4379gbd09gf7ea3203ab8e" version="1">Make everyone in your party start dancing.</content>
+  <content contentuid="hcf11f1d3g88c0g4ae8gb416g7eb1281ff5ce" version="1">Emotes: Basic</content>
+  <content contentuid="h6300e2f8gec6cg4ac1g9c82g6fb603b2b9ba" version="1">Lie, laugh, sit. Not to be confused with Live, Laugh, Love.</content>
+  <content contentuid="haecb9596g04e3g4d22g85f2g795ea53f91a2" version="1">Sit Down</content>
+  <content contentuid="hc566fc5cgfde3g4f73g985bg4b191b633680" version="1">Sit down on the ground.</content>
+  <content contentuid="had36a3dag1f93g4325g908bgf1d075d873e8" version="1">Sit on Target</content>
+  <content contentuid="h37e52601g6bebg4d54g863fgbe3b065b655b" version="1">Sit down on the selected object.</content>
+  <content contentuid="hda5c4c4dg5c26g4941gb1dcg03cc68b4d1be" version="1">Lie Down</content>
+  <content contentuid="he99230fega3f3g41aagb9e9g33e5bfd8935c" version="1">Lie down on the ground.</content>
+  <content contentuid="hcd9da0dcge5a1g4accga44bg60b36670b438" version="1">Lie on Target</content>
+  <content contentuid="hda278c9dg5cf0g4e63g83d4g4349ea7d1602" version="1">Lie down on the selected object.</content>
+  <content contentuid="h5e6a8b76g1a85g40feg8710gb79b56f8e8e4" version="1">This works only on some objects.</content>
+  <content contentuid="h753eafd2g1e8eg4e56ga4a5g00fa68db46b5" version="1">Laugh</content>
+  <content contentuid="h5dec0f69g34ffg4b14gbc62gd1b0a76473b9" version="1">Slump to the ground and laugh uncontrollably.</content>
+  <content contentuid="ha02ee79dgcde2g47fagaaa9gf920d0a830b8" version="1">Group Laugh</content>
+  <content contentuid="ha705491fgb2f9g45a2g8b0ag73ef9f80361f" version="1">Have the whole party laughing.</content>
+  <content contentuid="hd629c453g585eg495eg9342g132c26755aac" version="1">Beckon</content>
+  <content contentuid="hc001860eg8b14g4433g832ag93eabb731657" version="1">Quite smooth.</content>
+  <content contentuid="ha2254b7bg9da1g468bg8955g62acd83581c5" version="1">Stop Emotes</content>
+  <content contentuid="h0f48fb9bgf2c4g47bfg86e4g3ad16d6ac1df" version="1">End all continuously animated emotes and poses currently being performed by you and your party members.</content>
+  <content contentuid="he4ae1bbag8686g401agb04ag34aae7f8460f" version="1">Sleep</content>
+  <content contentuid="h2f5a1557g95e7g4b13g8251g86f99ae5cbe2" version="1">Go to sleep.</content>
+  <content contentuid="h893e17d4g94bdg439aga794g9c29c9e1bf4d" version="1">Emotes: Negative</content>
+  <content contentuid="hbdd9c298gc3fbg457egac0dg6de5be44fc55" version="1">The not-so-happy emotes.</content>
+  <content contentuid="ha2653921ge6a2g4cbag9184g038bfaaee3f3" version="1">Bow</content>
+  <content contentuid="h15bf7559ge5e2g4601g82d3g0b39e81e5ffa" version="1">Bow down with grace.</content>
+  <content contentuid="hd998d18eg23c9g45ffgbdb3g2ad1a19258e5" version="1">Shout</content>
+  <content contentuid="h0dd73736gd380g4fb1gb519g76bdc21ec16b" version="1">Yell out!</content>
+  <content contentuid="h61e86f46g9963g4ac4g9291gdb413aa2bb4c" version="1">Cough</content>
+  <content contentuid="h8fc24ae5g0023g4fabgb991gb90f0c2f9855" version="1">That wasn't what they meant by "Sage" background.</content>
+  <content contentuid="he1e7f9dcg6fe3g43b5gb18cg33d352cc1cc0" version="1">Cower</content>
+  <content contentuid="h7329b937gd85fg4b29g85e7g626a08110dac" version="1">Cower in fear.</content>
+  <content contentuid="h04f62031g73efg42b4g9490g5c23e257e50a" version="1">Dazed</content>
+  <content contentuid="hc381be10gf559g43f9g8529g905adcfb4c50" version="1">Act like you're dizzy.</content>
+  <content contentuid="h1744dce3g35eeg41a7g9ecdg9ca07fec75c7" version="1">Hurt</content>
+  <content contentuid="heb50c96fg201bg49f3ga723g25930411dd0e" version="1">Hunch over in pain.</content>
+  <content contentuid="h24587821g7a2dg4b04g8a72g1701577b3cef" version="1">Madness</content>
+  <content contentuid="h1362bc9bg5744g49dbg9be2g4dbe72e6031a" version="1">Become mad.</content>
+  <content contentuid="h0b481084g6119g4275g8e61ga95208cec44a" version="1">Toggle: Walk</content>
+  <content contentuid="h0efa40acg2bb9g4740g9c80g8cf1bc2c33f4" version="1">Toggles between walking and running.</content>
+  <content contentuid="ha7953040gb151g4d9fg8abagc4dbac30866f" version="1">Toggle: Walk (Group)</content>
+  <content contentuid="h8e1ea61fgc7cbg431ag8e54gf00ee987691e" version="1">Toggles between walking and running for your whole party.</content>
+  <content contentuid="h6a1a0295ge0fbg4269gb32agda3cdce625dd" version="1">Emotes: Misc</content>
+  <content contentuid="hf8311053g74d6g40ccg8395ga964505cd4eb" version="1">Miscellaneous emotes.</content>
+  <content contentuid="hd924d17fged2ag4f44g841dg2e0eda0c33e0" version="1">Serenade</content>
+  <content contentuid="hbc6cdbc4ge809g4275gb008gfaf6480f6b15" version="1">Sing to someone.</content>
+  <content contentuid="h8dbdee40g5844g4ca7gad6eg13b6b52d837d" version="1">Taunt</content>
+  <content contentuid="h2c4a5517g83b3g4c5fg82d0ge348e9cfb4bb" version="1">Be aggressive.</content>
+  <content contentuid="hbd759167g4936g40f2g84cegf17b2e1ae7f8" version="1">Psionic Pull</content>
+  <content contentuid="hac7306a4g40f1g4e88g95c7gf3ef6d107b86" version="1">Float up and pretend to telekinetically pull someone over.</content>
+  <content contentuid="h8104bc9eg2a26g445dga934g9ba85f1bf042" version="1">Flex</content>
+  <content contentuid="h5d30fecbg7e06g4001gad66g40452b0a4483" version="1">Yes.</content>
+  <content contentuid="he27916cfgc92ag4625g8a2bga6099c911cd0" version="1">Monk Stance</content>
+  <content contentuid="h6118725dg31dfg48c9g9f7fgf565a426e468" version="1">Challenge someone to a showdown.</content>
+  <content contentuid="h9fdbb244g4089g487bga664g5a24991b7eba" version="1">Emotes: Poses</content>
+  <content contentuid="h037f7458g42fcg4406g99acgab4209e116dc" version="1">IMPORTANT: To end these looping animations, you must either use Hide key - default key: C - or switch to another character and back. By design, using Ping now FREEZES an animation intead of ending it!</content>
+  <content contentuid="h2dbfc860gc40cg494bgbabcg37b0cb6752e9" version="1">Sit: Random</content>
+  <content contentuid="h49022dc1g6ab4g4974g84c7g35bc18fbde20" version="1">Sit down into various poses.</content>
+  <content contentuid="h585f721agc5eag48e8gbbc2g915aa4e83aed" version="1">Emotes: Standing Poses</content>
+  <content contentuid="h1d4b5209g4112g46b7ga2a9gb1c38d44e8b7" version="1">A container with [1] different standing poses.</content>
+  <content contentuid="he8b045b6g45b7g4d14gaeb6gbe17e606aada" version="1">Standing: Random</content>
+  <content contentuid="h3aea17eeg0aafg44f7gac93g996f2bad07d4" version="1">Pose with a random standing animation.</content>
+  <content contentuid="h06db7109ga8c6g41edg924fgd647d111663d" version="1">Stand 1: Chest Out</content>
+  <content contentuid="hc53f1325g96d0g4e95ga3b3gc85ba20a233a" version="1">Stand 2: Hands on Hip</content>
+  <content contentuid="he72bf6c8g34dcg4a13g835ag2f14d50f4dee" version="1">Stand 3: Hands Front</content>
+  <content contentuid="h76eb5defg8567g497ag90b2gec8b28e9d77a" version="1">Stand 4: Ponder Orb</content>
+  <content contentuid="h75dab92egf054g4f3ag93a8g13d6446af3cd" version="1">You're just going to use this one to ponder your orb right? Nothing else?</content>
+  <content contentuid="h556695a8g3f81g4aa9g86acg25cb5b4d4b82" version="1">Stand 5: Slouch</content>
+  <content contentuid="h5510a253gb4a5g48deg8617g7bbd683f17ea" version="1">Stand 6: Perplexed</content>
+  <content contentuid="h3a2c980dg36f0g40cbg9ce0g78988cd6c316" version="1">Stand 7: Stiff</content>
+  <content contentuid="h71abb270g71b6g4d20gb53fga7d4a317d823" version="1">Stand 8: Careful R</content>
+  <content contentuid="h38da2559g5b44g4aeag998bgbb261b2a22b1" version="1">Stand 9: Careful L</content>
+  <content contentuid="he964186ag8917g4ab4g8861gf66a32fa2798" version="1">Stand 10: Aggressive</content>
+  <content contentuid="he8ea67cdgb7b1g4893g9879g0e1b76f41aae" version="1">Stand 11: Cold</content>
+  <content contentuid="h00650a50g8e0dg4635ga71aga5a9c7902493" version="1">Stand 12: Arms Crossed</content>
+  <content contentuid="h4a06d709g4b05g44beg9f7fgf741a888c443" version="1">Stand 13: Crossed R</content>
+  <content contentuid="h0b998ce6gc047g4880gb4b0geb899b7c1769" version="1">Stand 14: Crossed L</content>
+  <content contentuid="h49dedc9age94eg4150g8932ge96ddb0dacd4" version="1">Stand 15: Hands on Hip</content>
+  <content contentuid="hf19cd68eg51cbg4cccgbed7g165f64466958" version="1">Stand 16: Injured</content>
+  <content contentuid="h3a5cc695g79c5g43d7gb9b1ga3ddf8ce6d40" version="1">Stand 17: Examine</content>
+  <content contentuid="h3b7f5d52gfa74g4c7bg94c5g670229f31191" version="1">Stand 18: Right Forward</content>
+  <content contentuid="haeec2321gd064g4db8gad56gc3607d6bac53" version="1">Stand 19: L Hand on Hip</content>
+  <content contentuid="hc414c6cfg0e95g40b5ga439g940bb6587928" version="1">Stand 20: Actually</content>
+  <content contentuid="h32a90f71gcd93g42ecg8073g9c17986c62c4" version="1">Stand 21: What</content>
+  <content contentuid="h3f0ea262gb135g49b4g95b1g97a1ba87b71a" version="1">Stand 22: Swole</content>
+  <content contentuid="h5ad53f56g95bfg4912g99b8g6507c7708ed6" version="1">Stand 23: Hand in Palm</content>
+  <content contentuid="h3aa5a8c8g5301g4e3dg9a97g3ea68d99584e" version="1">Stand 24: Spying</content>
+  <content contentuid="hf5ba53a4gfde9g4f94gbd82ge1c067aeaa1a" version="1">Stand 25: Hands on Heart</content>
+  <content contentuid="h46a70e87g991ag4c5dg82eag7e0fa80067ad" version="1">Stand 26: Nosey</content>
+  <content contentuid="hd1289850gfef5g4dafga3a5gdb60d0db6bfc" version="1">Stand 27: Beckon</content>
+  <content contentuid="h054560b6gbfedg40afgadbeg5923bf2e77b6" version="1">Stand 28: Distress</content>
+  <content contentuid="had9f8a93g9ecdg4035g9c3bgb1e1bfd200f8" version="1">Stand 29: Tipsy</content>
+  <content contentuid="hd6b9b872ge970g4e97g819dg996fac9b1288" version="1">Stand 30: Judgmental</content>
+  <content contentuid="hd4ffe4ccg8659g454bgb324g26b28e8ea009" version="1">Stand 31: Pray</content>
+  <content contentuid="h22cced31g4135g42bcg8a62g32ca90f386b4" version="1">Stand 32: Examine</content>
+  <content contentuid="h51293b7cg9820g4df4g9357gae10db141752" version="1">Stand 33: Swole</content>
+  <content contentuid="h4246dcc0gf6f1g4a7eg8defgb84b2b5a8170" version="1">Stand 34: Tense</content>
+  <content contentuid="h405782cfg9b5dg4d8dga41dge8b3f590402d" version="1">Stand 35: Tough</content>
+  <content contentuid="h07ec21adgc014g4cfega0cdge7e043dfac4b" version="1">Stand 36: Pray More</content>
+  <content contentuid="h0944cef6gc445g4913gbd27gb92b8eb6d70f" version="1">Stand 37: Gaze Up</content>
+  <content contentuid="h343a5bf5g06d5g48f0gbbabgc52417cd39f4" version="1">Stand 38: Look Down</content>
+  <content contentuid="hecb0f84dg607dg441eg97d3gd337fd2f6965" version="1">Do a standing pose.</content>
+  <content contentuid="h80fbe5a6ge969g4a32gb3e2g692df9e9f709" version="1">Coy 1: Hands Behind Back</content>
+  <content contentuid="h94034c0bg3adeg446dg90d1g20e55bc5a819" version="1">Coy 2: Hands In Front</content>
+  <content contentuid="h06f808f6geee4g490cg9a28gb5b61f05c040" version="1">Coy 3: Hands Behind Back</content>
+  <content contentuid="h53681c29g2ef6g40fegb6dbgb21793e26287" version="1">Coy 4: Restless</content>
+  <content contentuid="h83f516e4g90f4g4084g8c4eg6e73b6d240cd" version="1">Do a shy pose.</content>
+  <content contentuid="hfdd997e6ga637g4367g8ba3ga74abea93bc9" version="1">Sit 1: Prop L Leg</content>
+  <content contentuid="hd5f74884g8429g4aa7g8844gb5c6ded18c35" version="1">Sit 2: Prop R Leg</content>
+  <content contentuid="h15d0e0c8g7dc0g4b38gaaebg68eb45722b82" version="1">Sit 3: Up Back on Arms</content>
+  <content contentuid="h7f5763b9g8a3dg41ceg963eg5354aec23fae" version="1">Sit 4: Cross</content>
+  <content contentuid="heaecb26fgc9ccg48f6gb2beg77707ae308fc" version="1">Sit 5: Knee Hug</content>
+  <content contentuid="hde953a00g0980g4023g864ag9ccd3fb31a2a" version="1">Sit 6: Straight Legs</content>
+  <content contentuid="h708f5f08gb40cg4d53gb689g5ef8820c436e" version="1">Sit 7: Wall Sit</content>
+  <content contentuid="h707f8ffeg6178g4342gad33gf526dc5c7a9b" version="1">Sit 8: Lean Back L Arm</content>
+  <content contentuid="h84527a9ag2ee8g49efgaa9fg8eb1912655d8" version="1">Sit 9: Up Back on Arms</content>
+  <content contentuid="hbc2f85ceg55bag4b06gb801g15e832700419" version="1">Sit 10: Right Arm Back</content>
+  <content contentuid="hb879c1ecg0c28g455dgbd9dg61a71d9e27c8" version="1">Sit 11: Dainty</content>
+  <content contentuid="h0e32bb82gcf57g4dc4g8982ga3beaddba799" version="1">Sit 12: Slight Knee Bend</content>
+  <content contentuid="he79ad6adgd5d8g4069g9fb4gf307eba02874" version="1">Sit 13: Gaze Left</content>
+  <content contentuid="he5164039g7622g4aabg8098gc414227b49f2" version="1">Sit 14: Lean Back Look L</content>
+  <content contentuid="hd1a0fb8dgebfbg4413ga1c4g22eef1b3e00b" version="1">Sit 15: Look Right</content>
+  <content contentuid="h47bff5f9g5b1ag408dg8cc9gcdcfa4ef1f71" version="1">Sit 16: Look Around</content>
+  <content contentuid="h6641139bg7012g4200gab7ag51da4deae1f3" version="1">Sit 17: Lean Back Low</content>
+  <content contentuid="h88bd2921g6729g414aga2b1gd385f6d5683c" version="1">Sit 18: Orthongonal</content>
+  <content contentuid="hb121c5ccgbcc8g4f29g9505g9b83f2624323" version="1">Sit 19: Lean Back Knee Up</content>
+  <content contentuid="hbd6b3a39g4e41g45faga316g501e96734139" version="1">Sit 20: Contemplate Life</content>
+  <content contentuid="h29229d44gcb8fg4bd8gb247gd56b25cb9566" version="1">Do a sitting pose.</content>
+  <content contentuid="h9df751f8g56c0g423aga8d0g426465794f1f" version="1">Adopt one of two shy poses.</content>
+  <content contentuid="h1b359e15geff1g456eg96dfg724cc84854ba" version="1">Kneel 1: Both Legs</content>
+  <content contentuid="h730a5f15gf42bg4d68g9ed3g1d3c5b3b74ab" version="1">Kneel 2: Right Leg</content>
+  <content contentuid="h0f429a44geaadg4cdbga167ga7e25f2fe1ce" version="1">Kneel 3: Left Leg</content>
+  <content contentuid="h25723b82ge162g4b1dgbe2fg6e302ca4f1eb" version="1">Kneel 4: Turn</content>
+  <content contentuid="h62b74863gae67g4915g8b6dg684a0e9db86c" version="1">Kneel 5: Pain</content>
+  <content contentuid="h17b4594cg168bg4dc7gba70g18168873a6fa" version="1">Kneel 6: Look at Hands</content>
+  <content contentuid="h3a65a7c6gfeefg497ag8d7fg43cd13196c85" version="1">Kneel 7: Divine</content>
+  <content contentuid="hed5faa6eg1540g4441g895fgb73eb4a9cb98" version="1">Kneel 8: Inspect Nails</content>
+  <content contentuid="h16b39dc2g903bg4b92g9a8ag7278dd2c0b6e" version="1">Kneel 9: Hand on Heart</content>
+  <content contentuid="h6fbb4012g060ag4078g9b63g5f36606521b8" version="1">Kneel 10: Look Up</content>
+  <content contentuid="hf685f095g4a09g464bg9d2ag5564ba177cf1" version="1">Kneel 11: Dog</content>
+  <content contentuid="h1c842c83g4c88g4e95g9337g55c352ddbe0b" version="1">Kneel 12: Tall</content>
+  <content contentuid="h3ba060d7ga371g4c54g837dgda8542f86a54" version="1">Kneel 13: Panting</content>
+  <content contentuid="h00b1d592g87a0g4d12g94c9gd8b2555493e0" version="1">Kneel 14: Drying Nails</content>
+  <content contentuid="h2f6d8b71gbed2g4001g9469g3c1cbd32734f" version="1">Kneel 15: Looking Back</content>
+  <content contentuid="h881f750agf29ag4d6ag83deg62ba193b523b" version="1">Kneel 16: Initmidating</content>
+  <content contentuid="h75ec88a8g9e3fg4566ga2b8g66765c14c011" version="1">Kneel 17: Offer</content>
+  <content contentuid="h6f00244dgc4c6g47bag9383g6bc3741d46c3" version="1">Kneel 18: Exhausted</content>
+  <content contentuid="h33f9427dg3a54g4025g8af3g806293368767" version="1">Do a kneeling pose.</content>
+  <content contentuid="ha6642c36g067ag4e22gab75gb4c30e3fa502" version="1">Illithid Float</content>
+  <content contentuid="h39b93c3bg8e1bg44b5ga289gfd670fcafc8d" version="1">Float in place with Illithid powers.</content>
+  <content contentuid="hf8f77152g244bg4194ga337g0de8cd598dde" version="1">Emotes: Poses 2</content>
+  <content contentuid="h9627e529gefffg433eg8584ga1c3c706ef3d" version="1">Mosh</content>
+  <content contentuid="h67787831gef0cg4a2dg916agfe1dd91fa71d" version="1">You'll see.</content>
+  <content contentuid="he50f0d85g8819g4133g981cgc3e3a87bf4b2" version="1">T-Pose</content>
+  <content contentuid="h5d259a12gb44cg4de4ga99eg29461c8c802c" version="1">Classic.</content>
+  <content contentuid="h4cbc17beg27aag43fagaca3g220d13c35cc4" version="1">Fists Up</content>
+  <content contentuid="hecb20992g5d81g4d21gbee2gd583d25a9c90" version="1">Grrrr.</content>
+  <content contentuid="hfa06911dgcddbg4a3ega17eg40d6dd38e553" version="1">Emotes: Romance and Laying</content>
+  <content contentuid="hc7eb921fgea48g4045ga87dg57c29b94294b" version="1">Show your love.</content>
+  <content contentuid="hf574d99bg1b87g40begbbaege88a1837fcef" version="1">Romance 1: Kiss R</content>
+  <content contentuid="hbfd73b63g30bag494cgafedg75ab92888747" version="1">Romance 2: Get Up</content>
+  <content contentuid="hbc5693c8g78d9g46dega464g16a7fcfa15d8" version="1">Romance 3: Bottom</content>
+  <content contentuid="hc0c11a35gdd20g4e9bg8b29g736c909468ee" version="1">Romance 4: Gaze</content>
+  <content contentuid="h6342f6a2g75d1g4c3cgaa2dg5dc94c95d9af" version="1">Romance 5: Kneeling Kiss</content>
+  <content contentuid="h990277d1g1996g4cdbgb674gcd53e4ebbe87" version="1">Romance 6: Standing Kiss</content>
+  <content contentuid="hae191864g1e20g447cg9462gd2f071dced45" version="1">Romance 7: Stand to Lay</content>
+  <content contentuid="hdeeccd7cga686g4a67g9245g7a52b20241e6" version="1">Romace 8: Kneel to Lay</content>
+  <content contentuid="h6bffd03ag30cag4fd4gb955g36ae88af8f14" version="1">Romance 9: Head on Shoulder</content>
+  <content contentuid="h55b373a4g210fg4c5bg9212g412a10215b3a" version="1">Romance 10: Floating Kiss</content>
+  <content contentuid="h203f691egb4c4g45f5gb861g3cd8dc265c41" version="1">Romance 11: Sitting Peck</content>
+  <content contentuid="hf24a1499g9082g441eg94aagc4994d58fa75" version="1">Romance 12: Standing Peck</content>
+  <content contentuid="ha7f1d760g50dfg4aa3g85f8g3e340b17a596" version="1">Romance 13: Casual Peck</content>
+  <content contentuid="hfffc2fb0g75b7g4536gb49dga9d68c877004" version="1">Romance 14: Top Escalate</content>
+  <content contentuid="h5b32e913g7770g4dbag9991g80bed28ca2f9" version="1">Romance 15: Gnome Peck</content>
+  <content contentuid="hec862b9bg46e1g4500ga6d2g1daf16477a54" version="1">Romance 16: Admire</content>
+  <content contentuid="h360da16dg01ebg4a03g9b11ge32263f7e485" version="1">Romance 17: Casual Bottom</content>
+  <content contentuid="h4393f7aeg6e2dg46e4g9dc6g709d4e146cc1" version="1">Romance 18: Sitting Kiss</content>
+  <content contentuid="hea1036c8g4434g423eg9e6fgcc7d06e0acee" version="1">Romance 19: Grabbing Kiss</content>
+  <content contentuid="hc59964a9g9957g4fbfg9b5fg71e1d694944b" version="1">Romance 20: Sitting Kiss</content>
+  <content contentuid="h917758b7g4babg4855gb86egda87a223edc1" version="1">Romance 21: Fawn</content>
+  <content contentuid="h14e9afefg134bg413cg8d71gb96ce9608018" version="1">Romance 22: Wake Up</content>
+  <content contentuid="heca93d06gab00g44f4gb626g014e144fdd99" version="1">Romance 23: Floating Passion</content>
+  <content contentuid="h0d424f4fg8025g4e75gb0fdg038ed18b083b" version="1">Romance 24: Gnome Peck</content>
+  <content contentuid="h8199cb58g93f9g419fg9b08g9f7c1a0eba2d" version="1">Romance 25: Arms Spread Bottom</content>
+  <content contentuid="h3eb211d9gadebg4bccga101g888f698d9383" version="1">Romance 26: Swagger Kiss</content>
+  <content contentuid="h4b24fd32gcfc1g4588gb970g517bbfd61c56" version="1">Romance 27: Grabby Bottom</content>
+  <content contentuid="hf5fdd2e4g72bbg4845g8e0bg4239187adbe3" version="1">Romance 28: Pushed Back</content>
+  <content contentuid="hc166e6deg331eg4f6eg89eeg581b03a42618" version="1">Romance 29: Sitting Quick Peck</content>
+  <content contentuid="hcb42bebaga61dg48d5ga1d9gbd346e6c73b9" version="1">Romance 30: Kneeling Smooch</content>
+  <content contentuid="hfbe21430g8bcdg4a55g80acg9d4e925e4ebc" version="1">Romance 31: Floating Intimacy</content>
+  <content contentuid="ha60243f6gf889g453agbc2egdd1298610ade" version="1">Romance 32: Smooth Kiss</content>
+  <content contentuid="h633e54cfg6eb0g4a9dg8a09g62b0365ef01e" version="1">Romance 33: Wide Hug Kiss</content>
+  <content contentuid="h433be579ge796g4b97g916ege79a84be9ef0" version="1">Romance 34: Squirm</content>
+  <content contentuid="h0ceb3132g6abbg41edg8026gcaee6bc10363" version="1">Romance 35: Out of This World</content>
+  <content contentuid="h88b6e490g960ag4467g8e6ag842ddbb15886" version="1">Romance 36: Kneel and Kiss</content>
+  <content contentuid="hf8fbf2a3g0c52g4fb7ga9a2g92e5048a3389" version="1">Romance 37: Side Kiss</content>
+  <content contentuid="he354e191g7e64g4e6cgba03g0a74c613b55f" version="1">How cute.</content>
+  <content contentuid="h8e88be9dg87bfg49d4g8c75ge1d53eacc24d" version="1">Lay 1: Left</content>
+  <content contentuid="hc80efde8g5011g43a4g9565g71b00df75af7" version="1">Lay 2: Back</content>
+  <content contentuid="h09b15d3fgb5a3g4a01gbd74g07fd0eae0fec" version="1">Lay 3: Kneel to Back</content>
+  <content contentuid="h67f99509ga510g4f42g806cg076c150765cd" version="1">Lay 4: Back Animated</content>
+  <content contentuid="h8234783ega354g4ecag830fg7a6ffacd9dfa" version="1">Lay 5: Back Arms Out</content>
+  <content contentuid="ha636fc67gfa86g40c8g96a5g093f2ef0789f" version="1">Lay 6: Go Away</content>
+  <content contentuid="hdb713190ga293g485ag9931g630304bc71fe" version="1">Lay 7: Restless</content>
+  <content contentuid="hea612d0cg2ab2g40c9gb992g950c69950d16" version="1">Lay 8: Propped Up</content>
+  <content contentuid="hebd769f7gcd13g44cbg8c6ag9a36eccdb20a" version="1">Lay 9: Writhing</content>
+  <content contentuid="h8da1671dgbee1g4153g81b2g9bdd33ead07f" version="1">Lay 10: Quadruped</content>
+  <content contentuid="h1e7900b5ga166g4ef4g9871gd3f6e4840e63" version="1">Lay 11: Sprawled on Stomach</content>
+  <content contentuid="h7a0995acga14ag42a4gb2b2g8d03d6f2f21a" version="1">Lay 12: On Side Hands Out</content>
+  <content contentuid="hea263aeeg639bg4fe8gb640g71e7d7dcc7d3" version="1">Lay 13: The Light! It Burns</content>
+  <content contentuid="h764362e6gb3ccg44b8g9bddgee13dc6ee947" version="1">Lay 14: Zonked</content>
+  <content contentuid="hc5a11e58g1c9fg4273gba03g20bf856eecad" version="1">Pose lying down.</content>
+  <content contentuid="h3773751bgf65bg46abga019g9a8fbac745f1" version="1">Float 1: Caress</content>
+  <content contentuid="heb80ff8dg2f49g4344ga397g94ceee37d307" version="1">Float 2: Supine</content>
+  <content contentuid="h2288edc4g55d8g4085g9347g6e04105097ab" version="1">Float 3: Arched</content>
+  <content contentuid="hcfea4cddgae56g4bc2gbc5bg330861f034dc" version="1">Float 4: Dead</content>
+  <content contentuid="h38ed1156ge430g414bg80a6g5403b80baf3d" version="1">Float 5: Touch</content>
+  <content contentuid="hce0d1d05g3399g4257gb7f0g4c4bb8d069b2" version="1">Float 6: Arms Out</content>
+  <content contentuid="h7b90fa01ge108g4a7fg913dgd3ee3d0990b5" version="1">Float 7: Intimate</content>
+  <content contentuid="h9ce55c31g22edg4635ga6c1g8dd6af9ca6d1" version="1">Pose in the air, floating. Because you have decimals.</content>
+  <content contentuid="h33743bbcg9520g4860g9898g2934fbf13c42" version="1">Misc 1: Evil</content>
+  <content contentuid="h39b57deag2db0g47a4gb105g5c1913d304da" version="1">Misc 2: Gremlin</content>
+  <content contentuid="h90f6b8a7gdb95g4352ga9a8g81a17640a009" version="1">Misc 3: Reach Up</content>
+  <content contentuid="h0f4a29f3gf845g4bf8g90e0gd67bd8323b75" version="1">Misc 4: Bound</content>
+  <content contentuid="h6046b54fg1ebcg408dgaa05gdde4ee616914" version="1">Misc 5: Gossip</content>
+  <content contentuid="h5a2fd9a6g1234g4e70ga046g5b9d70cb49b8" version="1">Misc 6: Crouch</content>
+  <content contentuid="hce1a963dg748cg4cb9g8023g56e4dceae31a" version="1">Misc 7: Hand Stuck</content>
+  <content contentuid="h2d9947a4gbf73g46acg82a0g56f1378b7934" version="1">Misc 8: Regret</content>
+  <content contentuid="h033eeb76g42e3g4379g8421g9780ad74a4d2" version="1">Misc 9: Swim in Air</content>
+  <content contentuid="h9787adb6g1e7dg4a17ga276g5486bc5f3cdd" version="1">Misc 10: Defeated</content>
+  <content contentuid="hdb5dbec6g09ebg4ca9g86c6g79de6dfdac35" version="1">Misc 11: Give Gift</content>
+  <content contentuid="h2af4afb6gad27g4f7ag8183gefac3ec12545" version="1">Misc 12: Weird Cocoon</content>
+  <content contentuid="hfdc8cc8dg576ag4ae7gb591gb09c373a55fc" version="1">Misc 13: Comical Knockback</content>
+  <content contentuid="h1469d535g1414g4daeg9e49g3c851c7c8344" version="1">Misc 14: Extend Hand</content>
+  <content contentuid="hadfc9d61gbcbbg4c52gb8aegd393595967de" version="1">Misc 15: Fake Illness</content>
+  <content contentuid="h7bd49ee3g79d5g4fd8gbd8fgf4c092e363df" version="1">Misc 16: Zonked</content>
+  <content contentuid="hdbb4c7acgb734g492cg88d5g819dbd15f455" version="1">Misc 17: Kick Groin</content>
+  <content contentuid="h219b070cg23b4g4cc5g9ebcg894d86b0623c" version="1">Misc 18: Powerful</content>
+  <content contentuid="h1164dde7ga1e3g400ega0cfg3ab1cd72896f" version="1">Misc 19: Invisible Stairs</content>
+  <content contentuid="hff53db34ga1ceg4cc7ga493gd1afa8c1d4cc" version="1">Misc 20: Pushing</content>
+  <content contentuid="he268e249gb205g48a1ga518gb58cc706c242" version="1">I'm scared.</content>
+  <content contentuid="h97501aa3gb8c3g4456gb173g97386f5d88d1" version="1">Misc.</content>
+  <content contentuid="h9a026fe4g1873g42faga787g349617c3fe6c" version="1">Eat</content>
+  <content contentuid="hb1d50850g954ag470ag90ecge07b6bc370bf" version="1">Miel pops, zu zu zu, zu zu zu.</content>
+  <content contentuid="h0208c0e9gb4feg4e72gbe70g58ab09872bee" version="1">Dance Jump: Fail</content>
+  <content contentuid="h0838a2c8g890cg43f9g86fage62c5d1b6b8b" version="1">Uhh.</content>
+  <content contentuid="h3a530c79g8033g48d3ga2c9ga84bad8eb626" version="1">Dance Jump: Success</content>
+  <content contentuid="h0d51c1bdgd8e2g47b8g8c02g880a34ab813e" version="1">Yippee!</content>
+  <content contentuid="ha4ff419ag57f6g4905gb6a3ge5feec10073c" version="1">Ungraceful Dance</content>
+  <content contentuid="hd3f169a1g6e9bg4591g8f7egc2eee9f722dd" version="1">I don't know what this is either.</content>
+  <content contentuid="he9557909g7219g4f94g9df2g46d5b919e85c" version="1">Flowy Dance</content>
+  <content contentuid="h886f0afagec0cg4ce5g98c6ge37e140ad3e3" version="1">Twirly Dance</content>
+  <content contentuid="h9c505ad5gf2b9g472egbafcg83fa4be6932a" version="1">Weeeeeeeee.</content>
+  <content contentuid="h2527126dg0e77g473dg86ceg7f9262daaf50" version="1">Like water.</content>
+  <content contentuid="h69894630g1a59g401agb851g5581556f6a6e" version="1">Fancy Dance</content>
+  <content contentuid="hceec80e7g62dag4fd1g82fdg1dd3a1b581e2" version="1">Classy.</content>
+  <content contentuid="hae261e7cge563g4e61gb545g60aec1e1b5b2" version="1">Awkward Dance</content>
+  <content contentuid="h32ad56a9g117ag4e34g8ea4gdccd501dcd63" version="1">Oh.</content>
+  <content contentuid="hf5e85dbfg3c06g474fg807bg451b28cd602e" version="1">Yes Queen</content>
+  <content contentuid="hfcfe5819g7343g4b06ga176ge05d9ed44ade" version="1">Work it.</content>
+  <content contentuid="h619a9d33gd175g427eg9068g8a8eec457fa3" version="1">Quicksand</content>
+  <content contentuid="h97fb21cfgc794g48d8g81c0gc6974f8540a1" version="1">Stay calm stay calm stay calm.</content>
+  <content contentuid="hd3986583g2b1ag4a43g835eg84e291d22087" version="1">Psychic Damage 1</content>
+  <content contentuid="h4e735f53gbac4g4fcdgb3c4gdb30f65ba268" version="1">Psychic Damage 2</content>
+  <content contentuid="hd2202232g64e2g4916g9504g865e105effdc" version="1">Wince in pain at Gale's jokes.</content>
+  <content contentuid="h6893bceeg6ebdg43b4ga1ffg45aca6f38f47" version="1">Zombie 1</content>
+  <content contentuid="h84fd479eg7ddag44e6gbab6g5b62458bcac7" version="1">Zombie 2</content>
+  <content contentuid="h41f656cdgd111g4780g8453g34e105ebf6d9" version="1">You used to be the last of us.</content>
+  <content contentuid="h4e6bba1cg717ag4c00gace4gff28512c1d88" version="1">Armed: Stab Self</content>
+  <content contentuid="h8ff94403gb3f2g4bd2gaf05g443b83e071ff" version="1">Armed: Stab Self Even More</content>
+  <content contentuid="h7a84c392gc050g489cg84e6g3e9ba396c57c" version="1">Armed: Execute</content>
+  <content contentuid="h4d17b1fcg7a8dg4d87gb70fg8ff1b7901218" version="1">Armed: Execute 2</content>
+  <content contentuid="he6ec5e62g14d5g4361g9c79gf211037c1a0c" version="1">Armed: Inspect Weapon</content>
+  <content contentuid="hf6d9c7c3gcb7fg439agbd0ag332021d049ae" version="1">Armed: Evoke the Blade...</content>
+  <content contentuid="he21e44e2g3059g4d69gb052gd787abc53a76" version="1">Armed: ... Suffer Its Sting</content>
+  <content contentuid="h51c382a6g4bdcg4090g8051ge3abb337c179" version="1">Armed: Fishing</content>
+  <content contentuid="h13f3b4ddg1e44g40bcg912egfe7fcc37f591" version="1">Armed: Weapon Low</content>
+  <content contentuid="hc172b9f6g8cbfg4720g952bg46be65d3bf4a" version="1">Armed: Stab Head</content>
+  <content contentuid="h60b4a92eg2656g41fdg8612gcd55bff6e4c9" version="1">Armed: Admire Weapon</content>
+  <content contentuid="h308980b6gbf36g4358gbad7g8d5007c0ec5e" version="1">IMPORTANT: Bring out your weapons - default key: U - for these emotes!</content>
+  <content contentuid="h091f4a70gbe59g4431gbc9eg9002fe61a945" version="1">Vomit</content>
+  <content contentuid="haace4f61ge743g4cbegb7e9g50b7a21ae84a" version="1">Ew.</content>
+  <content contentuid="h9d473f70gee6fg435ega5cbg0493c4f5083c" version="1">Slap Butt</content>
+  <content contentuid="hf93a42c0g8b77g4d4dga936g08a48e4d109a" version="1">Why not?</content>
+  <content contentuid="h9d90205egb964g492dg848dg28ec5487a4e3" version="1">Kiss</content>
+  <content contentuid="h77704fcagd3a8g4814gb718g58ece51c43d9" version="1">Kiss the selected character.</content>
+  <content contentuid="hb374737fg492eg474fgbbe1g404a6c560248" version="1">Emotes: Voicelines</content>
+  <content contentuid="hddc1ea54ge877g4315gafdbg663a1a07f825" version="1">Each of these can vary depending on the character that speaks the voice line.</content>
+  <content contentuid="h2654450bg6de8g4efcg9617g88048977dc16" version="1">Victory</content>
+  <content contentuid="h8df7bb47g4826g44e9g872cg285ffabc7e6c" version="1">Compliment</content>
+  <content contentuid="h82cfc8eega5e2g4516gbe70g28ad22c2b7d2" version="1">Where'd He Go?</content>
+  <content contentuid="h3caa7489g4f69g46fdg840cgcbf53cb10c89" version="1">What'd That Do?</content>
+  <content contentuid="h1546c1bbg4936g4925g9c84g6d2e676ccb9b" version="1">Need Rest</content>
+  <content contentuid="hd4cf81e5g803cg40faga375g8b67e56db4b6" version="1">Worst Time for Nap</content>
+  <content contentuid="hb69b462fg25dbg490fg9cd5gd07d7e356eab" version="1">Looks Painful</content>
+  <content contentuid="he45f5f1cgec73g4158gb84bg7f28a01fbe2a" version="1">What's This?</content>
+  <content contentuid="h697760f0gf96fg4185ga9e1g5f2a5d2651f0" version="1">Worthless</content>
+  <content contentuid="hba12a6d5g5884g477bg9974gc90970607814" version="1">Not Much Use Anymore</content>
+  <content contentuid="hc98ac397gbe15g478ag8e8bg90f7a1ef4363" version="1">Gibberish</content>
+  <content contentuid="h17330b7eg2c9ag4556gb83dg91e90cb84d4f" version="1">Drink</content>
+  <content contentuid="ha1752734gd72fg4d01g82cdg1fc0394a0e6d" version="1">Go Down</content>
+  <content contentuid="h4f960f6cg22d9g414dgb9aeg5cf7a8eceb10" version="1">Quite the Welcome</content>
+  <content contentuid="h53912dc2g682cg4674gba37g952a75fb8771" version="1">Shouting Ahead</content>
+  <content contentuid="hb9dff6e0g8e32g4aa9g8181gd47c4aebeb52" version="1">Children's Game</content>
+  <content contentuid="h69e80d9dg6d32g4a9ag9d58ge6e4b28109f5" version="1">Good Riddance</content>
+  <content contentuid="h3f2b13dagc4aag4630g9b20g39d9e0ecdaa1" version="1">Could've Been Worse</content>
+  <content contentuid="ha2e5560cg7241g44d1ga98bgba185347dfdd" version="1">Dangerous Foe</content>
+  <content contentuid="h7b49397cg9c6dg4639gbb2eg2cc964589d47" version="1">What Happened Here?</content>
+  <content contentuid="h27abc1b1g3d26g4a97g8be8g3d46a81907a3" version="1">What Was That?</content>
+  <content contentuid="hc6472b95geeacg42e3g8bd6gcc48776a1d09" version="1">Get Back!</content>
+  <content contentuid="h92260c9cg56b7g4765g9a2cgbd41c46eb243" version="1">Something Just Woke</content>
+  <content contentuid="h456480e4gf30cg413dgb2e8gecb0516db1e0" version="1">More Wretched Things</content>
+  <content contentuid="h27c4f05eg8e04g42f3gb556geea15c980f41" version="1">Stay Back!</content>
+  <content contentuid="hc306e6d2g9d97g46a3gbfcfg14b96e8b8c0e" version="1">Now That's... Dedication?</content>
+  <content contentuid="h2cad62d2gdd1cg4b60gb7e5ged15fe4c337f" version="1">Chains uwu</content>
+  <content contentuid="h5accd25dgcf0eg487cg9dc6g123d49c5f9d8" version="1">Bruise uwu</content>
+  <content contentuid="h17234d7fg4d78g447bg9deag734d88ec79d7" version="1">Find Another Way</content>
+  <content contentuid="h58619a4fgb8a9g4b81g8779ge6131ae84321" version="1">Back to Start</content>
+  <content contentuid="h896443bdgbce0g4280ga9d1g490454bc54cc" version="1">Reeks of Death</content>
+  <content contentuid="hda148228gc47fg413fg9b8bg68d510e7871e" version="1">Watch For Trap</content>
+  <content contentuid="haa889aabgf5f2g480dg8fa7gcd07688ca93b" version="1">Say something!</content>
+  <content contentuid="h495dbfbag632dg4af5gaa53g361133e3bbc3" version="1">Mark of the Inquisition</content>
+  <content contentuid="ha2a6f2a8g248dg4303ga186gd22e9613942c" version="1">Herald of the Andraste... if you know you know.</content>
+  <content contentuid="h15a9908eg0552g4972gb622g86ae62cc9aab" version="1">Remove Emote Spells</content>
+  <content contentuid="h6c8626c2gf530g4231g9cecg5e8aa833b525" version="1">To remove all emote spells before uninstalling this mod, cast this spell twice within five seconds - this is to prevent accidental removal. To restore the spells, simply save and reload.</content>
+  <content contentuid="h320d9132g0165g4beeg9d60g650e87f88fe8" version="1">Summons Get Emotes: Enable</content>
+  <content contentuid="h9c45312dgb0b1g45f9g9bbagc3d7b89a9782" version="1">Allow party summons to receive emote spells. By default, they do not receive any.</content>
+  <content contentuid="he7093ee3g0a9fg40c3g82e1g7f5ea03abdaa" version="1">Summons Get Emotes: Disable</content>
+  <content contentuid="hc74690f6gcfacg40faga962g3097173c944d" version="1">Prevent party summons from receiving emote spells. This is active by default.</content>
+  <content contentuid="hc47f43d6g401ag4788g92ccgfb4db7147b5b" version="1">Shake Head</content>
+  <content contentuid="hc19fa143g32ddg4f11gbfe9g109279079b36" version="1">No.</content>
+  <content contentuid="hd1f97b6cgcddag4d6aga6edg39249b94d182" version="1">Disapprove</content>
+  <content contentuid="hf1a8da5eg1ae2g4873g8aecgd0cf79d202f4" version="1">No no no.</content>
+  <content contentuid="h98b3ff19g886bg4a99gaba4g988f81941cc9" version="1">Reverse Quicksand</content>
+  <content contentuid="hefc9d1a0gcef8g4c7agb50cg0380dfc6ef2d" version="1">Part of my Who Asked collection.</content>
+  <content contentuid="h70114c05g8148g43cbg8e6eg1f0f427edada" version="1">Channel Energy</content>
+  <content contentuid="hd81f7facg0c7eg468fg8129g7d786edeb829" version="1">No one watches cable anymore.</content>
+  <content contentuid="h72d8d60dg9257g45c9g8e9dgdf1d40728dd9" version="1">Beckon Team</content>
+  <content contentuid="h9a343151g5563g422ag8281gab2d495e6b6a" version="1">Go go go!</content>
+</contentList>

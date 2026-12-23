@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+    <version major="4" minor="0" revision="9" build="322" />
+    <region id="TextureAtlasInfo">
+        <node id="root">
+            <children>
+                <node id="TextureAtlasIconSize">
+                    <attribute id="Height" type="int32" value="64" />
+                    <attribute id="Width" type="int32" value="64" />
+                </node>
+                <node id="TextureAtlasPath">
+                    <attribute id="Path" type="LSString" value="BG3AI_6394b535-2ff8-79b6-93c1-49f9b5468f62\Assets\Textures\Icons\Icons_Emotes.dds" />
+                    <attribute id="UUID" type="FixedString" value="f9b3bde8-4652-4b38-a001-7ec30dbacd3a" />
+                </node>
+                <node id="TextureAtlasTextureSize">
+                    <attribute id="Height" type="int32" value="128" />
+                    <attribute id="Width" type="int32" value="2048" />
+                </node>
+            </children>
+        </node>
+    </region>
+    <region id="IconUVList">
+        <node id="root">
+            <children>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_SitOnTarget" />
+                    <attribute id="U1" type="float" value="0.0" />
+                    <attribute id="U2" type="float" value="0.03125" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_SitOnGround" />
+                    <attribute id="U1" type="float" value="0.03125" />
+                    <attribute id="U2" type="float" value="0.0625" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_GroupDance" />
+                    <attribute id="U1" type="float" value="0.0625" />
+                    <attribute id="U2" type="float" value="0.09375" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Serenade" />
+                    <attribute id="U1" type="float" value="0.09375" />
+                    <attribute id="U2" type="float" value="0.125" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Taunt" />
+                    <attribute id="U1" type="float" value="0.125" />
+                    <attribute id="U2" type="float" value="0.15625" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Flex" />
+                    <attribute id="U1" type="float" value="0.15625" />
+                    <attribute id="U2" type="float" value="0.1875" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_SoloDance" />
+                    <attribute id="U1" type="float" value="0.1875" />
+                    <attribute id="U2" type="float" value="0.21875" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_PoseSit" />
+                    <attribute id="U1" type="float" value="0.21875" />
+                    <attribute id="U2" type="float" value="0.25" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Coy" />
+                    <attribute id="U1" type="float" value="0.25" />
+                    <attribute id="U2" type="float" value="0.28125" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_LieOnGround" />
+                    <attribute id="U1" type="float" value="0.28125" />
+                    <attribute id="U2" type="float" value="0.3125" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_LieOnTarget" />
+                    <attribute id="U1" type="float" value="0.3125" />
+                    <attribute id="U2" type="float" value="0.34375" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_StopEmotes" />
+                    <attribute id="U1" type="float" value="0.375" />
+                    <attribute id="U2" type="float" value="0.40625" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Kneel" />
+                    <attribute id="U1" type="float" value="0.34375" />
+                    <attribute id="U2" type="float" value="0.375" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_SquadLaugh" />
+                    <attribute id="U1" type="float" value="0.40625" />
+                    <attribute id="U2" type="float" value="0.4375" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Cough" />
+                    <attribute id="U1" type="float" value="0.4375" />
+                    <attribute id="U2" type="float" value="0.46875" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Cower" />
+                    <attribute id="U1" type="float" value="0.46875" />
+                    <attribute id="U2" type="float" value="0.5" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Daze" />
+                    <attribute id="U1" type="float" value="0.5" />
+                    <attribute id="U2" type="float" value="0.53125" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Shout" />
+                    <attribute id="U1" type="float" value="0.53125" />
+                    <attribute id="U2" type="float" value="0.5625" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Bow" />
+                    <attribute id="U1" type="float" value="0.5625" />
+                    <attribute id="U2" type="float" value="0.59375" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_TPose" />
+                    <attribute id="U1" type="float" value="0.59375" />
+                    <attribute id="U2" type="float" value="0.625" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_KungFu" />
+                    <attribute id="U1" type="float" value="0.625" />
+                    <attribute id="U2" type="float" value="0.65625" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_PoseStand" />
+                    <attribute id="U1" type="float" value="0.65625" />
+                    <attribute id="U2" type="float" value="0.6875" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Walk" />
+                    <attribute id="U1" type="float" value="0.6875" />
+                    <attribute id="U2" type="float" value="0.71875" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_GroupWalk" />
+                    <attribute id="U1" type="float" value="0.71875" />
+                    <attribute id="U2" type="float" value="0.75" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Hurt" />
+                    <attribute id="U1" type="float" value="0.75" />
+                    <attribute id="U2" type="float" value="0.78125" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_FistsUp" />
+                    <attribute id="U1" type="float" value="0.78125" />
+                    <attribute id="U2" type="float" value="0.8125" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Romance" />
+                    <attribute id="U1" type="float" value="0.8125" />
+                    <attribute id="U2" type="float" value="0.84375" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_GoodDance" />
+                    <attribute id="U1" type="float" value="0.84375" />
+                    <attribute id="U2" type="float" value="0.875" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_BadDance" />
+                    <attribute id="U1" type="float" value="0.875" />
+                    <attribute id="U2" type="float" value="0.90625" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Floating" />
+                    <attribute id="U1" type="float" value="0.90625" />
+                    <attribute id="U2" type="float" value="0.9375" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Laying" />
+                    <attribute id="U1" type="float" value="0.9375" />
+                    <attribute id="U2" type="float" value="0.96875" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_VoiceBarks" />
+                    <attribute id="U1" type="float" value="0.96875" />
+                    <attribute id="U2" type="float" value="1.0" />
+                    <attribute id="V1" type="float" value="0.0" />
+                    <attribute id="V2" type="float" value="0.5" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Inquisition" />
+                    <attribute id="U1" type="float" value="0.0" />
+                    <attribute id="U2" type="float" value="0.03125" />
+                    <attribute id="V1" type="float" value="0.5" />
+                    <attribute id="V2" type="float" value="1.0" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="CLA_Action_Config" />
+                    <attribute id="U1" type="float" value="0.03125" />
+                    <attribute id="U2" type="float" value="0.0625" />
+                    <attribute id="V1" type="float" value="0.5" />
+                    <attribute id="V2" type="float" value="1.0" />
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

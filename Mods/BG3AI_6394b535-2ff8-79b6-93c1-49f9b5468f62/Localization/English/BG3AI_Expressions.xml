@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h908398fegfaf4g5e35g079ag83b6b7462f58" version="1">Expressions</content>
+  <content contentuid="h33845d3fg9995gce04gc36dg26ce59a5c88e" version="1">Facial expressions. BG3AI records the one you pick as an action, not as a spell.</content>
+  <content contentuid="hb1bd95aeg9a7fg44b2g9b6bgf421d0813ed3" version="1">More Expressions</content>
+  <content contentuid="h1f59e995g558eg450eg870fg9bd50bfe1ba4" version="1">Surprise, disgust, sleeping, dead, confusion and pain faces. BG3AI records the one you pick as an action, not as a spell.</content>
+  <content contentuid="hd513def5g9345g75afgdd32ge6ce68267a5e" version="1">Clear</content>
+  <content contentuid="h5c3cdfa7gd37dg1801gc96dgb07e5b3944b8" version="1">Clears this character's facial expression.</content>
+  <content contentuid="hfbbf0a41gd2dcg04bcg785fg15fd5bb537c9" version="1">Neutral</content>
+  <content contentuid="h2deff085g526fgb119gc206ga9b976cf233b" version="1">Neutral expressions.</content>
+  <content contentuid="h1a242d6eg429agd92ag61f8gb539ceb6cf03" version="1">Neutral (A)</content>
+  <content contentuid="ha8b8a6bdgadc9g21b9ge037ge9a6b973a94a" version="1">Sets this character's face to Neutral (A).</content>
+  <content contentuid="hf12cc869g7167gaa6dg160dg7b93c388f28e" version="1">Neutral (B)</content>
+  <content contentuid="h45659a96g885bg010fga3cfg1a51ea0b0a81" version="1">Sets this character's face to Neutral (B).</content>
+  <content contentuid="h467d6253gad6bg8681g5a9cga2e7b22a0c00" version="1">Neutral (C)</content>
+  <content contentuid="h7b051aa7g4b8cg946ag815fg7a176cddea62" version="1">Sets this character's face to Neutral (C).</content>
+  <content contentuid="h3e14dac9gccadg97b4ge5ecge8179ce95cd1" version="1">Neutral (D)</content>
+  <content contentuid="ha474ebcbg3343g2dcfg37a9gbbcf34dde350" version="1">Sets this character's face to Neutral (D).</content>
+  <content contentuid="h0aa883c8g1485ga3cag37deg07d17dcddbad" version="1">Neutral (E)</content>
+  <content contentuid="h03e7b14egf04cg3a6fga408g13d0c8844521" version="1">Sets this character's face to Neutral (E).</content>
+  <content contentuid="hcc695eadga781gab2bgae63g1fcf1aeba670" version="1">Neutral (X)</content>
+  <content contentuid="he9921d92g17d5g4b59g3f94gb3e1fb8ad161" version="1">Sets this character's face to Neutral (X).</content>
+  <content contentuid="h5567975fg03efga768gea51g7a222d4c473b" version="1">Happy</content>
+  <content contentuid="hf4295dc9g19d8g54d7g4077ge77842c4dbe9" version="1">Happy expressions.</content>
+  <content contentuid="h1a19b84dg9135g316fg5c60g3184cdc3e6dd" version="1">Happy (A)</content>
+  <content contentuid="h7c473e3ag9aefg7734g4be5g1b23ea3af64e" version="1">Sets this character's face to Happy (A).</content>
+  <content contentuid="he7fae5b6gf281gf8f0gaaaag153d72da195c" version="1">Happy (B)</content>
+  <content contentuid="h4b6f04d9gaeafg56a0g1f6bg48d7c9165259" version="1">Sets this character's face to Happy (B).</content>
+  <content contentuid="hd69a2c23g3a3cg58e6gc2bcg0b8493f867ef" version="1">Happy (C)</content>
+  <content contentuid="haeb9de6eg55d4g54b6g0186g7f7281360840" version="1">Sets this character's face to Happy (C).</content>
+  <content contentuid="h11a22227g4481gf3d5g069bgbd7b7228db59" version="1">Happy (D)</content>
+  <content contentuid="h404d2433g0eb0g974ag4f81gd15096fd1611" version="1">Sets this character's face to Happy (D).</content>
+  <content contentuid="h66f0f55ag82f5g457ag843bgc898e6d5ed47" version="1">Happy (Amused)</content>
+  <content contentuid="h3fc4b345g5923gb643g62c9g70e5b78a6175" version="1">Sets this character's face to Happy (Amused).</content>
+  <content contentuid="he606c44cg5df6gc1f2g9899g9cabb681bc0e" version="1">Happy (X)</content>
+  <content contentuid="h94826ab2g5fbag86e3g82efg24521ded8762" version="1">Sets this character's face to Happy (X).</content>
+  <content contentuid="hd4c88d87g672cg7715gb993g1b97761b40b2" version="1">Happy (Open Smile)</content>
+  <content contentuid="h699bdd16g9381gf89bg24ffgc673576fdd9b" version="1">Sets this character's face to Happy (Open Smile).</content>
+  <content contentuid="h1e60bbacg3bd3g1e44g14b3ga730156d49ad" version="1">Happy (Z)</content>
+  <content contentuid="hd0a7a742g9669g8676g626ag43221adcccee" version="1">Sets this character's face to Happy (Z).</content>
+  <content contentuid="h08205698g6cf0g6cfeg8371g5791476aab4d" version="1">Thinking</content>
+  <content contentuid="h52c6258eg8918gd21ag44ceg4e447b5c1168" version="1">Thinking expressions.</content>
+  <content contentuid="h3810c6c7g78feg7f15gc359g2f6d90600861" version="1">Thinking (A)</content>
+  <content contentuid="h00245cabg212ag9e2bg5f78g5d6d279ff272" version="1">Sets this character's face to Thinking (A).</content>
+  <content contentuid="h0f7e8fc2g36e2g1da0gfbb3gac683bd93718" version="1">Thinking (B)</content>
+  <content contentuid="h1c43ecaagd4b3g6e75g44d2gaba21b4700fe" version="1">Sets this character's face to Thinking (B).</content>
+  <content contentuid="h697fb6e5g2240gfb84ga8f1g51a876c1455b" version="1">Thinking (C)</content>
+  <content contentuid="hde095725gfdb8ga372gdb77g3e23639dc1e8" version="1">Sets this character's face to Thinking (C).</content>
+  <content contentuid="hbe397750g094ag23c4g046ag09ff5d9428e6" version="1">Thinking (D)</content>
+  <content contentuid="ha8f2de3fgb74fgf786g1898gee9dab015825" version="1">Sets this character's face to Thinking (D).</content>
+  <content contentuid="h146ef7c5gae73gc537g8f1ag10c95672fa87" version="1">Thinking (E)</content>
+  <content contentuid="h01ea0ce8g35ffg47ddg9330gd952a2102345" version="1">Sets this character's face to Thinking (E).</content>
+  <content contentuid="h98d105e0g391agbdf5ged05g07b5b9e7e86f" version="1">Thinking (X)</content>
+  <content contentuid="h1fe32d0bg673eg4f1agc918gc3e820058113" version="1">Sets this character's face to Thinking (X).</content>
+  <content contentuid="hbdd92becg3a37g5917g94b3g1b4e851321f7" version="1">Thinking (Y)</content>
+  <content contentuid="h487c355agf1aeg4f3fg6134ga137276cda6a" version="1">Sets this character's face to Thinking (Y).</content>
+  <content contentuid="h6f0edf99gf127gbdc4g99c4g4b4c6b1c6892" version="1">Thinking (Z)</content>
+  <content contentuid="hcfdc68ecg6196g5049g9a50gd58fae7020cb" version="1">Sets this character's face to Thinking (Z).</content>
+  <content contentuid="h2b62ffe0g70d0g47e1g2f71g6ad086e62b38" version="1">Angry</content>
+  <content contentuid="h08ea41d1g8b81gf4a8gd771g877cc6c841b3" version="1">Angry expressions.</content>
+  <content contentuid="h1d44ade2gda04g7995g770ag1ffb6edb74ae" version="1">Angry (A)</content>
+  <content contentuid="h0f51a5e6g9a4dg57c0ge23bgd4a32c795ee7" version="1">Sets this character's face to Angry (A).</content>
+  <content contentuid="h9e5b592cgfae1g7b3bge9c3g298b8157d12b" version="1">Angry (B)</content>
+  <content contentuid="h188b5e2ag3541g551agfaafg1491fface585" version="1">Sets this character's face to Angry (B).</content>
+  <content contentuid="ha72258c2g9159g922dg549ag87099e0c0c9e" version="1">Angry (C)</content>
+  <content contentuid="ha12f4ed0gf966gb365g042cgddcaaffb26fe" version="1">Sets this character's face to Angry (C).</content>
+  <content contentuid="h2402b447g013ag3623g0878gb7c996e1b642" version="1">Angry (D)</content>
+  <content contentuid="h1e8199e0g23c8g8cdcg5a8cgda1c9a8ca7a7" version="1">Sets this character's face to Angry (D).</content>
+  <content contentuid="ha3aeb471g03e7gb410gafc5gcfe4af033d7c" version="1">Angry (E)</content>
+  <content contentuid="h3cae280ag21f7gbf3ag6748g4cc98c621c94" version="1">Sets this character's face to Angry (E).</content>
+  <content contentuid="hd86745dfg3856g33fcgfe38gf47883c46e27" version="1">Angry (X)</content>
+  <content contentuid="hbe4f9488gd1ebg2d30gbba5g2b576c68ee5b" version="1">Sets this character's face to Angry (X).</content>
+  <content contentuid="h12d2f9aeg383cg8be9g2bacgaf028cb3ba3e" version="1">Angry (Y)</content>
+  <content contentuid="h28cc5cc0g878fg8c7ag8305gb71d857bd480" version="1">Sets this character's face to Angry (Y).</content>
+  <content contentuid="hd7c44b6ag8ba6g4f05gd12dg637d2c6d62f4" version="1">Angry (Z)</content>
+  <content contentuid="h6635f429g42e1g6230gc9d4g404625dcb643" version="1">Sets this character's face to Angry (Z).</content>
+  <content contentuid="ha24978b7g291cg3c88gdd2ageddadab45ff1" version="1">Fear</content>
+  <content contentuid="h0af771eag3c70g3f3dg345ag707144443a65" version="1">Fear expressions.</content>
+  <content contentuid="hcef71cc8g61efgd1cagb652g15e0ea42adbf" version="1">Fear (A)</content>
+  <content contentuid="h9ea61c0fg3c4cgf81cg4316g3c179186e6ae" version="1">Sets this character's face to Fear (A).</content>
+  <content contentuid="h2b47fc30g3a1eg061eg9c45g6f2b21fb4b5e" version="1">Fear (B)</content>
+  <content contentuid="h15ec0d15g36deg7b0fg16b1g7a5381c0021f" version="1">Sets this character's face to Fear (B).</content>
+  <content contentuid="h9763b709gc083gc2c5g7abbg9f60760924e1" version="1">Fear (C)</content>
+  <content contentuid="he9b53c4bg78c2g7123g3f6bg86d1c478743b" version="1">Sets this character's face to Fear (C).</content>
+  <content contentuid="hfd8839acgcae3g68a9g7050g110573dcb7de" version="1">Fear (Angrily Startled)</content>
+  <content contentuid="he091cbe1g28cdg28a8gba23g408d46c2169b" version="1">Sets this character's face to Fear (Angrily Startled).</content>
+  <content contentuid="h742b79efg9b50g5a1bgb004gc950be0dd6d2" version="1">Fear (X)</content>
+  <content contentuid="h0c06fa35g1333g6cd4gff64ge850baa2b954" version="1">Sets this character's face to Fear (X).</content>
+  <content contentuid="h36d7b093g3a78g5c2agffd3gcb74579ec642" version="1">Fear (Y)</content>
+  <content contentuid="h3a4d575bg2cdag64cdg1664gcd5e3f7290c5" version="1">Sets this character's face to Fear (Y).</content>
+  <content contentuid="h8bdd61e0ge351g1fcagddc0g9f474ddc7adb" version="1">Fear (Z)</content>
+  <content contentuid="h80333d18g57aege1abg9efdg166dcb665dcf" version="1">Sets this character's face to Fear (Z).</content>
+  <content contentuid="hbdff6041gc0d4ge91cg87fbgef246c446351" version="1">Sad</content>
+  <content contentuid="h18c82c44g5edfg3009g6f42g26fd01088b8e" version="1">Sad expressions.</content>
+  <content contentuid="h1e43982cg94b6ge5fagf5acge799f236f57e" version="1">Sad (A)</content>
+  <content contentuid="h9da4b4bcg046fg86e7g70f4gd9811b57ce6f" version="1">Sets this character's face to Sad (A).</content>
+  <content contentuid="h09bbdc59g4531gd0b4g6418g74fd60a55d75" version="1">Sad (B)</content>
+  <content contentuid="h3569d1d0gb056g01e5g1e09g4666e3408d1f" version="1">Sets this character's face to Sad (B).</content>
+  <content contentuid="h21164166g38dbgae54g2d29gb0f1ca4393c4" version="1">Sad (C)</content>
+  <content contentuid="h5c14fab9gf5f4g7e65ge7b6g04c13f821cb6" version="1">Sets this character's face to Sad (C).</content>
+  <content contentuid="h4dc60c68g5dd7g28b5ga8adg0a2814601155" version="1">Sad (X)</content>
+  <content contentuid="hcf993caegc1c9gc5dfgde1bgd33c77354fdb" version="1">Sets this character's face to Sad (X).</content>
+  <content contentuid="headb04c5g5945g69f0g6166g105d9b9bd277" version="1">Sad (Y)</content>
+  <content contentuid="h09de6d5cgbcd2g04e5gdc4cg1a4837628e35" version="1">Sets this character's face to Sad (Y).</content>
+  <content contentuid="h3c1f647cg22fcg855cge7efge5516e17f13b" version="1">Sad (Z)</content>
+  <content contentuid="hcf7ca272g326cg4c78g979cgdc5aed86e3b1" version="1">Sets this character's face to Sad (Z).</content>
+  <content contentuid="h51938051gf041g45b5g1d9bg1fe5bf58e7f4" version="1">Surprise</content>
+  <content contentuid="h677eae07gb772g18a1ged59gcac576a7e192" version="1">Surprise expressions.</content>
+  <content contentuid="h89ebd72dgc588gf2c2g01c0gfca470075db4" version="1">Surprise (A)</content>
+  <content contentuid="h229627f4g4b1dg600egd1edg3886823f0c25" version="1">Sets this character's face to Surprise (A).</content>
+  <content contentuid="h6ec804edg6822g2d92g5013g7ea3cba10be5" version="1">Surprise (B)</content>
+  <content contentuid="h57e9076cg5a14g0806g6c71g33962cff7bac" version="1">Sets this character's face to Surprise (B).</content>
+  <content contentuid="h5de4d0b3g54b8gab7ag9d37g149a8ed10ac4" version="1">Surprise (C)</content>
+  <content contentuid="h39c97251g3b36g4fd0g76c0g190d1733758e" version="1">Sets this character's face to Surprise (C).</content>
+  <content contentuid="h0d07a4adg099eg749ag75e5g73050905566e" version="1">Surprise (D)</content>
+  <content contentuid="h2c94671fg380cg6241gfc58g09f67a2a16fd" version="1">Sets this character's face to Surprise (D).</content>
+  <content contentuid="he5d27339gbe60gb8d1gabcbg0996c4c9335a" version="1">Surprise (X)</content>
+  <content contentuid="h49aa1487gd096g6c5bgd5d8gf0c866e9f5a8" version="1">Sets this character's face to Surprise (X).</content>
+  <content contentuid="h5e89b7ebgcab0g7651g782egea5296f1bfc0" version="1">Surprise (Y)</content>
+  <content contentuid="h0cc38c21g9967g6d82gdcedg5f9c1ab75aac" version="1">Sets this character's face to Surprise (Y).</content>
+  <content contentuid="h10a0b3fagad62g35bfg0f74gb7c8bdde5b04" version="1">Surprise (Z)</content>
+  <content contentuid="h20f7744age4d6ga97agc055g26528c919fc2" version="1">Sets this character's face to Surprise (Z).</content>
+  <content contentuid="h5e3c0b0ag582fg2fd1g5d60g87225423c397" version="1">Disgust</content>
+  <content contentuid="he98267a7g5c77ga26dgc289gf91c397b6c1b" version="1">Disgust expressions.</content>
+  <content contentuid="h420a6609g6ba2gc8e3g6d94gad9d51a1399d" version="1">Disgust (A)</content>
+  <content contentuid="h40b036b2g530dg16d3g0a1fgeeff9da321c3" version="1">Sets this character's face to Disgust (A).</content>
+  <content contentuid="h2021e605gaaedg3b6dg34bfg7ab98bb0cb60" version="1">Disgust (B)</content>
+  <content contentuid="hbe73bf94g043egd6b5ga77cge2fd26b26740" version="1">Sets this character's face to Disgust (B).</content>
+  <content contentuid="hcd8bba1dg0e50g5591g6016g3a7cc907045c" version="1">Disgust (C)</content>
+  <content contentuid="h36a6baadgce1ag6898gc829gd3a35780184d" version="1">Sets this character's face to Disgust (C).</content>
+  <content contentuid="ha637f9a6g514eg425dg733eg950a1524f0f1" version="1">Disgust (X)</content>
+  <content contentuid="h470c7e10g648ag4f57gbfc2gaf19d0a8f4ed" version="1">Sets this character's face to Disgust (X).</content>
+  <content contentuid="h82b267e7geca1gd9c1gbf8cg48b26e556b18" version="1">Disgust (Y)</content>
+  <content contentuid="h6cd77ca7g9454g48efg9ee4gdeb5cecb4c7a" version="1">Sets this character's face to Disgust (Y).</content>
+  <content contentuid="hbe3d7a92gfc5cg5b34g3292g75a7f96070e2" version="1">Disgust (Z)</content>
+  <content contentuid="h72cd427eg864bgcd5bgebbdg5145144dc2b1" version="1">Sets this character's face to Disgust (Z).</content>
+  <content contentuid="h6066ac4dgf7aag0b2fg9a3bg8355a4798a7d" version="1">Sleeping</content>
+  <content contentuid="h43df98c0g00efg6c70gdb6cg01a4c5db803b" version="1">Sleeping expressions.</content>
+  <content contentuid="h6565da3cg0c64gdd36g2504g51ac3112fc3b" version="1">Sleeping (A)</content>
+  <content contentuid="ha3b53434ga972g2694g53a0g071bbb85aead" version="1">Sets this character's face to Sleeping (A).</content>
+  <content contentuid="h4258e5e5g4aaag00a6g4081g98f9367500e7" version="1">Sleeping (X)</content>
+  <content contentuid="h3a86d32dg43bdgaab2g7ef8g9d5d6a0e8465" version="1">Sets this character's face to Sleeping (X).</content>
+  <content contentuid="ha1992ea1gd964gde26g1f0aga9194ee37c0c" version="1">Sleeping (Y)</content>
+  <content contentuid="h8090edb3g1225ged39g3d6fgdaccb1566ad7" version="1">Sets this character's face to Sleeping (Y).</content>
+  <content contentuid="h656c975fge19ag686dga3a6gcba7a8b55d2d" version="1">Sleeping (Z)</content>
+  <content contentuid="hb9f32b61g395fg598dg8febgc4f52097a2f1" version="1">Sets this character's face to Sleeping (Z).</content>
+  <content contentuid="h0cd65732gc5f3g36aag9422ga914b494c76d" version="1">Dead</content>
+  <content contentuid="h17ead7beg9030gdb0fgd727gc4c5c3c28cd8" version="1">Dead expressions.</content>
+  <content contentuid="h7380d4ddg4263g9fa2g39feg9f05de0d54f5" version="1">Dead (A)</content>
+  <content contentuid="hcc975aecg360fgf2e1ge46eg636e1541de8e" version="1">Sets this character's face to Dead (A).</content>
+  <content contentuid="h71d0e056gdba6gb6dege489g179700ffbcd9" version="1">Dead (B)</content>
+  <content contentuid="h44ce67d4gfe40g13f6gaba9g9fa5d2e96b75" version="1">Sets this character's face to Dead (B).</content>
+  <content contentuid="hafe4de6agfbafgc675g9991g07f6acbedf18" version="1">Dead (C)</content>
+  <content contentuid="hc3aec6dag69f0g058dg82fbg6c422911dc7d" version="1">Sets this character's face to Dead (C).</content>
+  <content contentuid="h577aaf8egd070g35f5gebb7g290dcaf354ae" version="1">Dead (X)</content>
+  <content contentuid="h6b3339cag7287g2b50g496dg91b71fa829dd" version="1">Sets this character's face to Dead (X).</content>
+  <content contentuid="hd2199ee3g7ff4gd65fg97cag0431d36c7db5" version="1">Dead (Y)</content>
+  <content contentuid="h05bc4ebdgbfbfg1672gbb86g479bbb272ae5" version="1">Sets this character's face to Dead (Y).</content>
+  <content contentuid="h9dad91abgcc00g7cfaga92agf2dfea8d2d5f" version="1">Dead (Z)</content>
+  <content contentuid="hce5a509ega637g8c01g110dg8c26d447c6de" version="1">Sets this character's face to Dead (Z).</content>
+  <content contentuid="h3d261a24g5562g0208g2680g2e50b1dc75fe" version="1">Confusion</content>
+  <content contentuid="hc73adc43g51d6gd54ag9688gd2a1bc6889a0" version="1">Confusion expressions.</content>
+  <content contentuid="hd7506485gb01eg025ege3b9ga0ce080bb41d" version="1">Confusion (A)</content>
+  <content contentuid="h70eb6359gc009gcb88g70beg4ac598f0812e" version="1">Sets this character's face to Confusion (A).</content>
+  <content contentuid="hf53c4deegbe22g00acgaee5g09388ef29beb" version="1">Confusion (B)</content>
+  <content contentuid="hbefbe344ga5a1g5ab4g57f2g1b8117dbb4e8" version="1">Sets this character's face to Confusion (B).</content>
+  <content contentuid="h223ef3e2g9500g534ag9845gc41caed5d3bd" version="1">Confusion (C)</content>
+  <content contentuid="had0bf235g94b9g1308g9bd0gaec39978b412" version="1">Sets this character's face to Confusion (C).</content>
+  <content contentuid="h3264ea1fg4241ge8d7g1428g8d938b6a8d65" version="1">Confusion (X)</content>
+  <content contentuid="hff5b18ffg422ag0215g1079g0c8797ca9f11" version="1">Sets this character's face to Confusion (X).</content>
+  <content contentuid="hdba46e71gab89g97e9gb3cbg67328b170df7" version="1">Confusion (Y)</content>
+  <content contentuid="h67e16ef0g853cgf454g14dcgc52dc72bcdd6" version="1">Sets this character's face to Confusion (Y).</content>
+  <content contentuid="hde2990f7ge9a2g5a62gf15ag84716df39345" version="1">Confusion (Z)</content>
+  <content contentuid="h45e3a2a2g1dd8g77abg9501g756a39e36e08" version="1">Sets this character's face to Confusion (Z).</content>
+  <content contentuid="h2e920d94g4c78g2e67g95b7gc6d39eaaf4d3" version="1">Pain</content>
+  <content contentuid="ha1083f50g8f5dgfb5cgd95eg8b33f5250991" version="1">Pain expressions.</content>
+  <content contentuid="hd1121e6cga297g06b3g3509g1599fcffdd07" version="1">Pain (A)</content>
+  <content contentuid="h136b995cg9723g6997g9fdfg9b71ba8dc9fc" version="1">Sets this character's face to Pain (A).</content>
+  <content contentuid="hb2f03984ga804gad9bg9cf1g9dfd6172bd24" version="1">Pain (B)</content>
+  <content contentuid="hfe6ee2acg239ag435eg5006ge70c0a6c76ae" version="1">Sets this character's face to Pain (B).</content>
+  <content contentuid="h6fe90458g8aacgd59bg4033g7921b1106088" version="1">Pain (C)</content>
+  <content contentuid="h81b988f7gaffbg748cg1fedga55475e38440" version="1">Sets this character's face to Pain (C).</content>
+  <content contentuid="h4fe1b4acg1b71gedbfg47f4g84089bfd40e1" version="1">Pain (X)</content>
+  <content contentuid="hade966d3gb2c4g0d1bg57b2g648c29069962" version="1">Sets this character's face to Pain (X).</content>
+  <content contentuid="h3666d3bcgef09gb2e0g2fdcg8f8f20266749" version="1">Pain (Y)</content>
+  <content contentuid="hb16d326dg5b00g6be7g7423g01b0ff93fbf9" version="1">Sets this character's face to Pain (Y).</content>
+  <content contentuid="h2a135908g24aeg4f5bg09b2g2d328c0efcec" version="1">Pain (Z)</content>
+  <content contentuid="h7f2548fcg8ff6g3339gd41ag45314d03668a" version="1">Sets this character's face to Pain (Z).</content>
+</contentList>

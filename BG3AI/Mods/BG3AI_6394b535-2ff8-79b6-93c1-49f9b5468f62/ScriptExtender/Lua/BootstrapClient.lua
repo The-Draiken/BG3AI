@@ -1,6 +1,0 @@
-Ext.Require("Shared/Config.lua")
-Ext.Require("Shared/Channels.lua")
-Ext.Require("Client/MCMClient.lua")
-Ext.Require("Client/GamePauseClient.lua")
-Ext.Require("Client/ManualSpeechClient.lua")
-Ext.Require("Client/DialogueCaptureClient.lua")

@@ -1,7 +1,0 @@
-{
-    "RequiredVersion": 1,
-    "ModTable": "RoleplayMod",
-    "FeatureFlags": [
-        "Lua"
-    ]
-}

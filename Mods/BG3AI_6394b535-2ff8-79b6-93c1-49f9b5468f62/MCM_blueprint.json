@@ -1,0 +1,817 @@
+{
+    "SchemaVersion": 1,
+    "Optional": true,
+    "Tabs": [
+        {
+            "TabName": "Manual Speech Keys",
+            "TabId": "manual_speech_keys",
+            "Sections": [
+                {
+                    "SectionId": "keyboard_actions_section",
+                    "SectionName": "Keyboard Actions",
+                    "Settings": [
+                        {
+                            "Id": "open_close_keybinding",
+                            "Name": "Open/Close Box",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F4",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to open or close the Manual Speech dialog box."
+                        },
+                        {
+                            "Id": "open_close_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only open/close the dialog box and lose its default game action."
+                        },
+                        {
+                            "Id": "thoughts_keybinding",
+                            "Name": "Focus Thoughts Input",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F5",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to open the box and jump to the Thoughts input field."
+                        },
+                        {
+                            "Id": "thoughts_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only focus the Thoughts input and lose its default game action."
+                        },
+                        {
+                            "Id": "speech_keybinding",
+                            "Name": "Focus Speech Input",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F6",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to open the box and jump to the Speech input field."
+                        },
+                        {
+                            "Id": "speech_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only focus the Speech input and lose its default game action."
+                        },
+                        {
+                            "Id": "send_keybinding",
+                            "Name": "Send Message",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F7",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to send the current message (same as clicking Send)."
+                        },
+                        {
+                            "Id": "send_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only send messages and lose its default game action."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Controller",
+            "TabId": "controller",
+            "Sections": [
+                {
+                    "SectionId": "controller_actions_section",
+                    "SectionName": "Controller Actions",
+                    "Settings": [
+                        {
+                            "Id": "controller_open_close_button",
+                            "Name": "Open/Close Box",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Controller button to open or close the Manual Speech dialog box. Leave blank to disable."
+                        },
+                        {
+                            "Id": "controller_open_close_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this button will only open/close the dialog box and lose its default game action."
+                        },
+                        {
+                            "Id": "controller_thoughts_button",
+                            "Name": "Focus Thoughts Input",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Controller button to open the box and focus the Thoughts input. Leave blank to disable."
+                        },
+                        {
+                            "Id": "controller_thoughts_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this button will only focus the Thoughts input and lose its default game action."
+                        },
+                        {
+                            "Id": "controller_speech_button",
+                            "Name": "Focus Speech Input",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Controller button to open the box and focus the Speech input. Leave blank to disable."
+                        },
+                        {
+                            "Id": "controller_speech_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this button will only focus the Speech input and lose its default game action."
+                        },
+                        {
+                            "Id": "controller_send_button",
+                            "Name": "Send Message",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Controller button to send the current message. Leave blank to disable."
+                        },
+                        {
+                            "Id": "controller_send_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this button will only send messages and lose its default game action."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Disabled Keys",
+            "TabId": "disabled_keys",
+            "Sections": [
+                {
+                    "SectionId": "disabled_keyboard_section",
+                    "SectionName": "Disabled Keyboard Keys",
+                    "Description": "Assign keyboard keys here to suppress their default game action. These keys will do nothing — no BG3AI action and no base game action.",
+                    "Settings": [
+                        {
+                            "Id": "disabled_key_1",
+                            "Name": "Disabled Key 1",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_1_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_2",
+                            "Name": "Disabled Key 2",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_2_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_3",
+                            "Name": "Disabled Key 3",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_3_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_4",
+                            "Name": "Disabled Key 4",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_4_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        },
+                        {
+                            "Id": "disabled_key_5",
+                            "Name": "Disabled Key 5",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Press a key to disable it. Leave empty to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_key_5_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled key."
+                        }
+                    ]
+                },
+                {
+                    "SectionId": "disabled_controller_section",
+                    "SectionName": "Disabled Controller Buttons",
+                    "Description": "Assign controller buttons here to suppress their default game action. These buttons will do nothing — no BG3AI action and no base game action.",
+                    "Settings": [
+                        {
+                            "Id": "disabled_ctrl_1",
+                            "Name": "Disabled Button 1",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_1_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_2",
+                            "Name": "Disabled Button 2",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_2_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_3",
+                            "Name": "Disabled Button 3",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_3_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_4",
+                            "Name": "Disabled Button 4",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_4_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        },
+                        {
+                            "Id": "disabled_ctrl_5",
+                            "Name": "Disabled Button 5",
+                            "Type": "enum",
+                            "Default": "",
+                            "Options": {
+                                "Choices": [
+                                    "",
+                                    "A",
+                                    "B",
+                                    "X",
+                                    "Y",
+                                    "DPadLeft",
+                                    "DPadRight",
+                                    "DPadUp",
+                                    "DPadDown",
+                                    "Back",
+                                    "Start",
+                                    "Touchpad",
+                                    "LeftStick",
+                                    "RightStick",
+                                    "LeftShoulder",
+                                    "RightShoulder",
+                                    "TriggerLeft",
+                                    "TriggerRight"
+                                ]
+                            },
+                            "Description": "Select a button to disable. Leave blank to not disable anything."
+                        },
+                        {
+                            "Id": "disabled_ctrl_5_enabled",
+                            "Name": "Enable",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Check to activate this disabled button."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Combat Log",
+            "TabId": "combat_log",
+            "Sections": [
+                {
+                    "SectionId": "combat_log_thoughts_section",
+                    "SectionName": "Thoughts",
+                    "Settings": [
+                        {
+                            "Id": "thoughts_in_combat_log",
+                            "Name": "Show party members' thoughts in the combat log",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "On: a party member's private thought is written to the combat log, marked (thinking), whether or not they also spoke. The game shows it over their head too while it plays."
+                        },
+                        {
+                            "Id": "npc_thoughts_with_speech_in_combat_log",
+                            "Name": "Show NPC thoughts when they speak",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "On: when a character outside the party says something, the thought behind it is written to the combat log after the spoken line, marked (thinking)."
+                        },
+                        {
+                            "Id": "npc_thoughts_alone_in_combat_log",
+                            "Name": "Show NPC thoughts when they don't speak",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "On: when a character outside the party only thinks, or thinks while doing something without saying a word, that thought is written to the combat log, marked (thinking). This can get busy in crowded places."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Roleplay Director",
+            "TabId": "roleplay_director",
+            "Sections": [
+                {
+                    "SectionId": "roleplay_director_window_section",
+                    "SectionName": "Window",
+                    "Settings": [
+                        {
+                            "Id": "roleplay_director_open",
+                            "Name": "Roleplay Director",
+                            "Type": "event_button",
+                            "Options": { "Label": "Open window" },
+                            "Description": "Opens the in-game Roleplay Director: Queue request, Force nearby reactions and Drive roleplay without leaving the game. The full controls are also in the Roleplay Director Panel tab."
+                        },
+                        {
+                            "Id": "roleplay_director_keybinding",
+                            "Name": "Open/Close Window",
+                            "Type": "keybinding",
+                            "Default": {
+                                "ScanCode": "F9",
+                                "Modifier": "NONE"
+                            },
+                            "Description": "Keyboard key to open or close the Roleplay Director window. You can also type bg3ai_director in the Script Extender console."
+                        },
+                        {
+                            "Id": "roleplay_director_override",
+                            "Name": "Override Default",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "If checked, this key will only open/close the Roleplay Director and lose its default game action."
+                        },
+                        {
+                            "Id": "roleplay_director_show_on_load",
+                            "Name": "Open the window when a save loads",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Open the Roleplay Director window automatically after loading a save."
+                        }
+                    ]
+                },
+                {
+                    "SectionId": "roleplay_director_defaults_section",
+                    "SectionName": "Defaults",
+                    "Settings": [
+                        {
+                            "Id": "roleplay_director_hearing",
+                            "Name": "Default hearing distance",
+                            "Type": "slider_float",
+                            "Default": 1.0,
+                            "Options": {
+                                "Min": 0.25,
+                                "Max": 3.0
+                            },
+                            "Description": "Starting hearing distance for Queue request. 1.0 is a normal voice, lower is a quiet aside, higher is a shout."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Fights",
+            "TabId": "fights",
+            "Sections": [
+                {
+                    "SectionId": "fights_leaving_section",
+                    "SectionName": "Leaving a fight",
+                    "Settings": [
+                        {
+                            "Id": "enemies_who_leave_become_neutral",
+                            "Name": "Enemies who leave a fight become neutral",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: when BG3AI takes an enemy out of a fight (Roleplay Director 'Leave combat' or 'Flee', the app's leave_combat, or an NPC agreeing to peace), they become neutral and leave their combat group, so the rest of their group can't pull them back in. They can't join any fight until that one is over. Bosses keep their side. Console: !bg3ai_standdown_list shows who was changed, !bg3ai_standdown_undo <name> puts one back."
+                        },
+                        {
+                            "Id": "npcs_who_agree_to_peace_leave_fights",
+                            "Name": "NPCs who give up or run leave the fight",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: an NPC in a fight who gives up or accepts a peaceful end steps out of the fight by themselves, and one who runs ('I'm getting out of here', *turns and flees*, *limps off*) leaves it and runs away from you. No Roleplay Director needed, and it works with the app's 'Disable concrete AI actions while in combat' on. BG3AI reads what they say, what they think, and what they do in *asterisks*. Moving to cover, flanking or hiding does not count. Once you or a companion has called for an end to the fight ('drop your weapons', 'do you want to go on?'), a grudging 'Fine' or a lowered weapon counts as well. Party members and bosses never leave this way. Console: !bg3ai_peace_test <line> shows what a line would do."
+                        },
+                        {
+                            "Id": "enemies_you_talk_to_in_fights_answer",
+                            "Name": "Enemies you talk to in a fight answer you",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: when you speak to enemies during a fight, by name or to all of them ('you all, lay down your arms'), the app is told who you mean and asks them first. A misspelled name still counts. The app only asks a few characters per line, so if someone you spoke to was skipped, BG3AI asks for their answer when the app is done with the others, within about a minute and a half. What they answer is up to them. Enemies who are down can't answer. Console: !bg3ai_combat_talk shows who still owes you an answer."
+                        },
+                        {
+                            "Id": "downed_enemies_leave_settled_fights",
+                            "Name": "Downed enemies leave once the others gave up",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: when at least one enemy has given up or run and everyone still in the fight on their side is down, the downed ones are taken out of the fight as well, so it can end. It does nothing in a fight where nobody gave up. What becomes of them then is up to the next setting."
+                        },
+                        {
+                            "Id": "stabilise_downed_enemies",
+                            "Name": "Stabilise downed enemies after talking",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: enemies who are down stop dying and get back up with 1 health, no longer hostile. This happens when BG3AI takes them out of a fight, and when a fight ends in which an enemy gave up, also if another mod ended it. In a fight you won by force alone nothing changes. Bosses and your own party are left alone. It needs 'Enemies who leave a fight become neutral' to be on. Off: they go on rolling death saves and can die. Console: !bg3ai_stabilise shows who is down nearby, !bg3ai_stabilise <name> helps one up."
+                        }
+                    ]
+                },
+                {
+                    "SectionId": "fights_gave_up_section",
+                    "SectionName": "Enemies who gave up",
+                    "Settings": [
+                        {
+                            "Id": "surrender_xp_percent",
+                            "Name": "XP for enemies who surrender (percent of a kill)",
+                            "Type": "slider_int",
+                            "Default": 50,
+                            "Options": {
+                                "Min": 0,
+                                "Max": 100
+                            },
+                            "Description": "An enemy you talk into giving up earns everyone in the party this share of the XP that killing them pays in the base game, for their level and rank. It is the same with or without the Rest System. 0 turns it off. If you kill them later after all, the game only pays the rest, so the two never add up to more than one kill. Bosses, enemies who were already down and those who ran on their own don't count (for downed ones, the Rest System and Skynet have their own XP). It needs 'Enemies who leave a fight become neutral' to be on. Console: !bg3ai_surrender_xp shows who paid what, !bg3ai_surrender_xp pay also pays for those who gave up before this setting existed."
+                        },
+                        {
+                            "Id": "surrendered_enemies_can_leave",
+                            "Name": "Enemies who gave up leave when talked into it",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: tell enemies who gave up to go, one by name or all of them ('leave this place and never return', 'Torgga, you can go'), during the fight or afterwards. If they agree, they run out of sight and are gone; if they would rather stay, they stay. BG3AI asks those who don't answer, twice at most. Someone who says 'I'm leaving' without being told goes too, and so does an enemy who runs from a fight. 'Wait!' or 'Mari, don't go' stops them while you can still see them. They take what they carry with them, except keys and story items, which you get. Bosses never leave. It needs 'Enemies who leave a fight become neutral' to be on. Console: !bg3ai_leavers shows who left, !bg3ai_leavers here <name> brings one back."
+                        },
+                        {
+                            "Id": "enemies_who_left_can_return",
+                            "Name": "Enemies who left can come back for revenge",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: BG3AI remembers what those who left said and thought after they gave up. Whoever holds a grudge ('this isn't over', 'you'll regret this', 'for now') may turn up in one of your later fights in the same region: a chance of 1 in 5 in each of the first four fights, about 1 in 3 in the next three, and for certain in the eighth. They come back healed and at least as high in level as you, three together at most, and only once. Never in camp, never in a fight with a boss, and not in the first five minutes. Those who were thankful, or simply left, don't come back."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Banter",
+            "TabId": "banter",
+            "Sections": [
+                {
+                    "SectionId": "banter_base_game_section",
+                    "SectionName": "The game's own banter",
+                    "Settings": [
+                        {
+                            "Id": "base_game_banter",
+                            "Name": "Base-game banter",
+                            "Type": "enum",
+                            "Default": "Normal",
+                            "Options": {
+                                "Choices": [
+                                    "Normal",
+                                    "Less often",
+                                    "Off"
+                                ]
+                            },
+                            "Description": "Banter is what characters say by themselves, over their heads, with no conversation open. Normal: as in the game. Less often: you hear a line once as usual, then whoever said it waits the minutes set below before repeating themselves. Off: characters in the world stay quiet. Lines that quests need, crime warnings and battle shouts always play, and so do answers when you click someone. With Off you can miss someone calling for help."
+                        },
+                        {
+                            "Id": "base_game_banter_repeat_minutes",
+                            "Name": "Minutes before a repeat",
+                            "Type": "slider_int",
+                            "Default": 5,
+                            "Options": {
+                                "Min": 1,
+                                "Max": 60
+                            },
+                            "Description": "Used by Less often: how long someone waits before repeating banter you have already heard.",
+                            "VisibleIf": {
+                                "Conditions": [
+                                    {
+                                        "SettingId": "base_game_banter",
+                                        "Operator": "==",
+                                        "ExpectedValue": "Less often"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "Id": "ai_talkers_drop_base_game_banter",
+                            "Name": "No more banter from characters who have talked through the AI",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: once a character has said something through the AI app, they never go back to their base-game banter in this save, whatever is picked above. Only speech counts, not thoughts. Characters count from the first AI line they say with this setting in the mod. Console: !bg3ai_banter_status shows who counts and which lines were stopped, !bg3ai_banter_forget <name> gives someone their banter back."
+                        },
+                        {
+                            "Id": "base_game_banter_covers_companions",
+                            "Name": "Include companions' party banter",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: the settings above also cover the chats your companions have with each other while travelling. Off: those always play. Companions' remarks about places and things stay either way."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Party",
+            "TabId": "party",
+            "Sections": [
+                {
+                    "SectionId": "party_clones_section",
+                    "SectionName": "NPCs joining the party",
+                    "Settings": [
+                        {
+                            "Id": "npcs_join_as_clones",
+                            "Name": "NPCs join as clones",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: an NPC who agrees to join (through the app, or the Roleplay Director's Join party) joins as a clone that looks like them and levels up and takes a class like any player character, as in the Adventuring and Expanded Rest System. Character creation opens right away, or once a fight or game conversation is over: pick their race and body, and any class; the face doesn't matter. The clone gets their name, look, story flags and clothes (as items it wears), and the NPC is hidden. What the NPC wears and carries moves to the clone. When they leave the party, the NPC is back where the clone stood, with their things, and the clone is kept; if they join again, the same clone comes back. The table below can keep an original away for good. Companions and hirelings still join the game's own way. Console: !bg3ai_clone_status."
+                        },
+                        {
+                            "Id": "clone_originals_stand_in_for_scenes",
+                            "Name": "The original stands in for conversations and cutscenes",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: talking to a clone plays their own dialogue from the game, and when the game starts a conversation or cutscene with them, the original NPC appears where the clone stands and the clone comes back when it ends. Not during fights, and not for barks."
+                        },
+                        {
+                            "Id": "clone_brush_off_line",
+                            "Name": "Others brush off a clone who starts a conversation",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "A clone can't start a conversation. On: whoever you click while playing a clone says a short line over their head, such as \"You're not the one I'm meant to be talking to.\" (the lines are CloneBrushOffLines in Config.lua). Off: nothing happens."
+                        },
+                        {
+                            "Id": "strip_the_dead_and_looted",
+                            "Name": "Strip the dead and looted (built-in ImmersiveNudity)",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Only used when neither the Adventuring and Expanded Rest System nor ImmersiveNudity_SE_Patch is installed: each has its own copy of ImmersiveNudity, which the clones then use instead. On: looted corpses lose their baked clothes and leave them as items, as ImmersiveNudity_SE_Patch does. Clones' looks lose their baked clothes either way."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "TabName": "Compatibility",
+            "TabId": "compatibility",
+            "Sections": [
+                {
+                    "SectionId": "compatibility_names_section",
+                    "SectionName": "Character Names",
+                    "Settings": [
+                        {
+                            "Id": "remove_mod_names_from_npc_names",
+                            "Name": "Remove mod names under NPC names",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "On: when an NPC's name comes with the name of a mod on a second line (for example \"REALMS RESTORED - [2] Heads\" over Alfira's head), BG3AI removes that line after each level loads and every two minutes. Only a line that exactly matches an installed mod's name is removed. Turning it off stops further changes; names already fixed stay fixed until you load a save. Console: !bg3ai_fixnames runs it at once."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
